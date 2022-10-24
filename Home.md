@@ -4,10 +4,11 @@
 
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
-* [Italics and Bold](opg1)
-* [Headers](opg2)
-* [Links](opg3)
-* [Images](opg4)
-* [Blockquotes](opg5)
-* [Lists](opg6)
-* [Paragraphs](opg7)
+* [Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
+* [Headers](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.2.PNG)
+* [Links](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.3.PNG)
+* [Images](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.4.PNG)
+* [Blockquotes](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.5.PNG)
+* [Lists 1](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.6.pt1.PNG)
+* [Lists 2](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.6.pt2.PNG)
+* [Paragraphs](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.7.PNG)
