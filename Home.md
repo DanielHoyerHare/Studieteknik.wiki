@@ -13,7 +13,7 @@
 * [Lists 2](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.6.pt2.PNG)
 * [Paragraphs](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.7.PNG)
 
-<details>
+* <details>
   <summary>Italics and Bold</summary>
   
   ![Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
