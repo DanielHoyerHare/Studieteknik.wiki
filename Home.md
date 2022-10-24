@@ -14,18 +14,8 @@
 * [Paragraphs](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.7.PNG)
 
 <details>
-  <summary>Click me</summary>
+  <summary>Italics and Bold</summary>
   
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-
-  ### Some Code
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
+  ![Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
+  
 </details>
