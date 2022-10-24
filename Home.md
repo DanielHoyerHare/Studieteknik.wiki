@@ -1,6 +1,6 @@
 # Studieteknik
 
-### Målpinde: [Se målpinde](målpinde)
+### [Se målpinde](målpinde)
 
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
@@ -47,3 +47,5 @@
   
   ![Paragraphs](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.7.PNG)
 </details>
+
+[My board](https://github.com/users/DanielHoyerHare/projects/1/views/1)
