@@ -1,3 +1,3 @@
 # Studieteknik
 
-### [Se målpinde]()
+### [Se målpinde](målpinde)
