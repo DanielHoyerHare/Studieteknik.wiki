@@ -4,37 +4,37 @@
 
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
-* <details>
+<details>
   <summary>Italics and Bold</summary>
   
   ![Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
 </details>
 
-* <details>
+<details>
   <summary>Headers</summary>
   
   ![Headers](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.2.PNG)
 </details>
 
-* <details>
+<details>
   <summary>Links</summary>
   
   ![Links](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.3.PNG)
 </details>
 
-* <details>
+<details>
   <summary>Images</summary>
   
   ![Images](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.4.PNG)
 </details>
 
-* <details>
+<details>
   <summary>Blockquotes</summary>
   
   ![Blockquotes](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.5.PNG)
 </details>
 
-* <details>
+<details>
   <summary>Lists</summary>
   
   ![Lists 1](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.6.pt1.PNG)
@@ -42,7 +42,7 @@
   ![Lists 2](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.6.pt2.PNG)
 </details>
 
-* <details>
+<details>
   <summary>Paragraphs</summary>
   
   ![Paragraphs](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.7.PNG)
