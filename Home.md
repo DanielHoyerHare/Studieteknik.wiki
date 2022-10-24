@@ -4,7 +4,6 @@
 
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
-* [Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
 * [Headers](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.2.PNG)
 * [Links](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.3.PNG)
 * [Images](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.4.PNG)
@@ -17,5 +16,46 @@
   <summary>Italics and Bold</summary>
   
   ![Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
+</details>
+
+* <details>
+  <summary>Italics and Bold</summary>
   
+  ![Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
+</details>
+
+* <details>
+  <summary>Italics and Bold</summary>
+  
+  ![Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
+</details>
+
+* <details>
+  <summary>Italics and Bold</summary>
+  
+  ![Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
+</details>
+
+* <details>
+  <summary>Italics and Bold</summary>
+  
+  ![Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
+</details>
+
+* <details>
+  <summary>Italics and Bold</summary>
+  
+  ![Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
+</details>
+
+* <details>
+  <summary>Italics and Bold</summary>
+  
+  ![Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
+</details>
+
+* <details>
+  <summary>Italics and Bold</summary>
+  
+  ![Italics and Bold](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.1.PNG)
 </details>
