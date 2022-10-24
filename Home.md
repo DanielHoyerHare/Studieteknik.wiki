@@ -12,3 +12,20 @@
 * [Lists 1](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.6.pt1.PNG)
 * [Lists 2](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.6.pt2.PNG)
 * [Paragraphs](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/t.7.PNG)
+
+<details>
+  <summary>Click me</summary>
+  
+  ### Heading
+  1. Foo
+  2. Bar
+     * Baz
+     * Qux
+
+  ### Some Code
+  ```js
+  function logSomething(something) {
+    console.log('Something', something);
+  }
+  ```
+</details>
