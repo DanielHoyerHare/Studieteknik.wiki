@@ -62,7 +62,6 @@
 1. Du kan søge efter fag
 2. Du kan søge efter lærer
 3. Du kan søge efter elev
-
 Man indtaster det nummer funktion som man gerne vil bruge. Foreksempel: søge efter fag vil være '1'.  
 Her indtaster man et passende input som man vil søge efter. Foreksempel: 'Databaser'
 
