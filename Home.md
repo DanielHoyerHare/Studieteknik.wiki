@@ -50,7 +50,7 @@
 
 [My board](https://github.com/users/DanielHoyerHare/projects/1/views/1)
 
-###Softwareudviklingsmodeller:
+### Softwareudviklingsmodeller:
 
 * Vandfald da chefen forhåbentlig er intelligent nok til at formidle hvad firmaet har brug for
 * Her kan både vandfald og agile bruges, hvis gaming firmaet vil opnå en chok faktor vil vandfald være bedst, hvis firmaet vil have det rammer spillernes forventninger vil agile være bedst
