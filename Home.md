@@ -59,7 +59,8 @@
 ### User story for søgemaskinen for H3 forløb:
 
 * Programmet består af 3 søge muligheder.
- 1. Du kan søge efter fag
- 2. Du kan søge efter lærer
- 3. Du kan søge efter elev
+1. Du kan søge efter fag
+2. Du kan søge efter lærer
+3. Du kan søge efter elev  
+Man indtaster det nummer funktion som man gerne vil bruge. Foreksempel: søge efter fag vil være '1'.
 
