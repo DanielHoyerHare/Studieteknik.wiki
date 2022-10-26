@@ -56,3 +56,10 @@
 * Her kan både vandfald og agile bruges, hvis gaming firmaet vil opnå en chok faktor vil vandfald være bedst, hvis firmaet vil have det rammer spillernes forventninger vil agile være bedst
 * Vandfald da kunden skal kunne forstå det gennem vejledninger
 
+### User story for søgemaskinen for H3 forløb:
+
+* Programmet består af 3 søge muligheder.
+ 1. Du kan søge efter fag
+ 2. Du kan søge efter lærer
+ 3. Du kan søge efter elev
+
