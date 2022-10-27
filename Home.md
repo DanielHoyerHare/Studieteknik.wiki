@@ -83,5 +83,5 @@ Her indtaster man et passende input som man vil søge efter. Foreksempel: 'Datab
 <details>
   <summary>Mockup</summary>
   
-  ![Mockup](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/Mockup.png)
+  ![Mockup](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/Mockup.jpg)
 </details>
