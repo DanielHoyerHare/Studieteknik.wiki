@@ -65,3 +65,8 @@
 Man indtaster det nummer funktion som man gerne vil bruge. Foreksempel: søge efter fag vil være '1'.  
 Her indtaster man et passende input som man vil søge efter. Foreksempel: 'Databaser'.
 
+<details>
+  <summary>Use case</summary>
+  
+  ![Use case](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/Use%20Case.png)
+</details>
