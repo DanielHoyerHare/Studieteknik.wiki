@@ -80,3 +80,8 @@ Her indtaster man et passende input som man vil søge efter. Foreksempel: 'Datab
   ![Wireframe](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/Wireframe.png)
 </details>
 
+<details>
+  <summary>Mockup</summary>
+  
+  ![Mockup](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/Mockup.png)
+</details>
