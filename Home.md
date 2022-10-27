@@ -65,9 +65,18 @@
 Man indtaster det nummer funktion som man gerne vil bruge. Foreksempel: søge efter fag vil være '1'.  
 Her indtaster man et passende input som man vil søge efter. Foreksempel: 'Databaser'.
 
+# UML
+
 <details>
   <summary>Use case</summary>
   
   ![Use Case](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/Use%20Case.png)
   ![Use Case Beskrivelse](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/Use%20Case%20Beskrivelse.png)
 </details>
+
+<details>
+  <summary>Wireframe</summary>
+  
+  ![Wireframe](https://raw.githubusercontent.com/DanielHoyerHare/Studieteknik/main/Wireframe.png)
+</details>
+
